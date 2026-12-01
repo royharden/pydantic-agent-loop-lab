@@ -1,0 +1,11 @@
+[project]
+name = "pydantic-agent-loop-lab"
+version = "0.1.0"
+description = "Offline synthetic tool validation and bounded retry diagnostic"
+requires-python = ">=3.11"
+dependencies = ["pydantic-ai-slim==2.63.0", "pytest==9.0.2"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "--strict-config --strict-markers"
